@@ -321,13 +321,15 @@ def _api(path, timeout=8):
     return json.load(urllib.request.urlopen(API + path, timeout=timeout))
 
 
-def _wait_api(sec=30):
-    for _ in range(sec):
+def _wait_api(sec=30, proc=None):
+    for _ in range(sec * 2):
+        if proc is not None and proc.poll() is not None:
+            return False
         try:
             _api("/version", timeout=3)
             return True
         except Exception:
-            time.sleep(1)
+            time.sleep(0.5)
     return False
 
 
@@ -336,37 +338,62 @@ def probe(max_nodes=6000, max_test_bandwidth=60):
     if len(nodes) > max_nodes:
         log(f"节点过多（{len(nodes)}），截取前 {max_nodes} 个测速")
         nodes = nodes[:max_nodes]
-    names = [n["name"] for n in nodes]
 
     os.makedirs(WORK, exist_ok=True)
-    cfg = {
-        "mixed-port": MIXED, "allow-lan": False, "mode": "global", "log-level": "warning",
-        "external-controller": "127.0.0.1:19090", "secret": "",
-        "proxies": nodes,
-        "proxy-groups": [{"name": "ALL", "type": "url-test", "url": TEST_URL,
-                          "interval": 3600, "tolerance": 5, "lazy": True,
-                          "proxies": [n["name"] for n in nodes] + ["DIRECT"]}],
-        "rules": ["MATCH,ALL"],
-    }
     cfg_path = os.path.join(WORK, "test.yaml")
-    io.open(cfg_path, "w", encoding="utf-8").write(
-        yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False,
-                       default_flow_style=False, width=100000))
+
+    def _write_cfg(px_list):
+        cfg = {
+            "mixed-port": MIXED, "allow-lan": False, "mode": "global", "log-level": "warning",
+            "external-controller": "127.0.0.1:19090", "secret": "",
+            "proxies": px_list,
+            "proxy-groups": [{"name": "ALL", "type": "url-test", "url": TEST_URL,
+                              "interval": 3600, "tolerance": 5, "lazy": True,
+                              "proxies": [n["name"] for n in px_list] + ["DIRECT"]}],
+            "rules": ["MATCH,ALL"],
+        }
+        io.open(cfg_path, "w", encoding="utf-8").write(
+            yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False,
+                           default_flow_style=False, width=100000))
 
     exe = get_mihomo()
-    log("启动内核...")
-    _logf = open(os.path.join(WORK, "mihomo.log"), "wb")
-    proc = subprocess.Popen([exe, "-d", WORK, "-f", cfg_path],
-                            stdout=_logf, stderr=_logf)
-    try:
-        if not _wait_api():
-            _logf.flush()
+    proc = None
+    _logf = None
+    for _attempt in range(200):
+        _write_cfg(nodes)
+        log("启动内核...(候选节点 %d)" % len(nodes))
+        _logf = open(os.path.join(WORK, "mihomo.log"), "wb")
+        proc = subprocess.Popen([exe, "-d", WORK, "-f", cfg_path],
+                                stdout=_logf, stderr=_logf)
+        if _wait_api(proc=proc):
+            break
+        _logf.flush()
+        try:
+            _logtxt = io.open(os.path.join(WORK, "mihomo.log"), encoding="utf-8", errors="replace").read()
+        except Exception as _e:
+            _logtxt = "log read failed: %r" % (_e,)
+        m = re.search(r"proxy (\d+):", _logtxt)
+        bad = None
+        if m:
+            bi = int(m.group(1))
+            if 0 <= bi < len(nodes):
+                bad = nodes[bi]
+        try:
+            if proc.poll() is None:
+                proc.terminate()
+                proc.wait(timeout=5)
+        except Exception:
             try:
-                _tail = io.open(os.path.join(WORK, "mihomo.log"), encoding="utf-8", errors="replace").read()[-5000:]
-            except Exception as _e:
-                _tail = "log read failed: %r" % (_e,)
-            log("mihomo exit=%r\n----- mihomo.log tail -----\n%s\n----- end -----" % (proc.poll(), _tail))
-            raise RuntimeError("内核 API 未就绪")
+                proc.kill()
+            except Exception:
+                pass
+        if bad is not None and len(nodes) > 1:
+            log("  mihomo 拒绝节点 #%d %s，已剔除并重试" % (bi, bad.get("name")))
+            nodes = nodes[:bi] + nodes[bi + 1:]
+            continue
+        log("mihomo 启动失败: exit=%r\n----- mihomo.log tail -----\n%s\n----- end -----" % (proc.poll(), _logtxt[-4000:]))
+        raise RuntimeError("内核 API 未就绪")
+    try:
 
         d = _api("/proxies")["proxies"]
         skip = {"Selector", "URLTest", "Fallback", "LoadBalance", "Direct",
