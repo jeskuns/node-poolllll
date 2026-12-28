@@ -1,9 +1,9 @@
 name: daily-node-refresh
 
-# 每天 UTC 03:17（北京时间 11:17）自动清洗一次节点池
+# 每天 UTC 00:00（北京时间 08:00）自动清洗一次节点池
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch: {}      # 也可以手动点一下立即跑
 
 permissions:
