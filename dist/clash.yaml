@@ -1,236 +1,133 @@
-# auto-generated 2026-12-26 03:57 UTC
-# available 24 nodes after cleaning
+# auto-generated 2026-12-28 01:24 UTC
+# available 16 nodes after cleaning
 # groups: AUTO (url-test) / NODE (select)
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: ??- 014 1153M 43ms
-  type: vmess
-  network: tcp
-  server: 45.86.51.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: ??-US-188.208.48.9- 999M 54ms
+- name: ??- 304 504M 59ms
   type: ss
-  server: 188.208.48.9
+  server: 38.64.138.121
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 788 906M 64ms
+- name: ??- 213 453M 61ms
+  type: ss
+  server: 38.68.134.131
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 145 448M 50ms
+  type: ss
+  server: 167.88.62.68
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 336 441M 55ms
+  type: ss
+  server: 38.114.121.152
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 344 422M 57ms
+  type: ss
+  server: 38.128.66.32
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 071 400M 85ms
+  type: ss
+  server: 216.106.178.238
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 164 398M 49ms
+  type: ss
+  server: 38.68.134.239
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- Join+Telegram:@ 397M 63ms
   type: vmess
-  network: tcp
-  server: 188.208.48.17
+  server: 38.64.138.187
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
-- name: ??-US-193.151.163.1 865M 51ms
-  type: ss
-  server: 193.151.163.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 869 600M 34ms
-  type: vmess
+  tls: true
+  servername: xmfhlpy.com
   network: tcp
-  server: 38.86.135.210
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: ??-US-40.27.216.81- 592M 92ms
+  udp: true
+- name: ??- 152 373M 62ms
   type: ss
-  server: 40.27.216.81
+  server: 38.128.66.19
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??-CA-178.93.212.10 569M 104ms
-  type: ss
-  server: 178.93.212.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??-CA-178.93.212.17 489M 101ms
-  type: ss
-  server: 178.93.212.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??-US-62.169.132.20 416M 95ms
-  type: ss
-  server: 62.169.132.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 819 331M 45ms
-  type: vmess
-  network: tcp
-  server: 38.107.226.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: ??-US-167.88.62.69- 328M 100ms
-  type: ss
-  server: 167.88.62.69
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 811 285M 69ms
-  type: vmess
-  network: tcp
-  server: 169.197.141.95
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: ??-US-68.67.199.171 277M 104ms
-  type: ss
-  server: 68.67.199.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??-US-38.99.82.25-0 268M 59ms
-  type: ss
-  server: 38.99.82.25
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 816 261M 77ms
-  type: vmess
-  network: tcp
-  server: 216.152.149.160
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: ??- 835 257M 54ms
-  type: vmess
-  network: tcp
-  server: 67.220.95.24
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: ??- 870 227M 73ms
-  type: vmess
-  network: tcp
-  server: 38.91.101.177
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: ??-US-67.220.74.86- 212M 100ms
-  type: ss
-  server: 67.220.74.86
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 871 182M 68ms
-  type: vmess
-  network: tcp
-  server: 38.91.101.225
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: ??-US-152.233.17.98 159M 97ms
-  type: ss
-  server: 152.233.17.98
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 818 131M 75ms
-  type: vmess
-  network: tcp
-  server: 38.91.100.162
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: ??- 1227 128M 86ms
+- name: ??-@NexGozar | 9#3 341M 82ms
   type: vless
-  network: ws
-  server: 172.66.47.45
-  port: 443
-  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
-  servername: ezaccess-project-f62c30.pages.dev
-  skip-cert-verify: false
-  tls: true
+  server: 3h-unitedstates1.09vpn.com
+  port: 80
+  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
   udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: ezaccess-project-f62c30.pages.dev
-    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-- name: ??- 1165 111M 78ms
-  type: vless
+  skip-cert-verify: true
   network: ws
-  server: 104.25.140.242
-  port: 443
-  uuid: ccf77c73-e06f-4bca-8fa7-08806ada8360
-  servername: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
   ws-opts:
+    path: /vless/
     headers:
-      Host: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
-    path: /ef76a487a3a6a1fb?ed=2560
-- name: ??- 1091 18M 85ms
-  type: vless
-  network: ws
-  server: 104.21.209.174
-  port: 443
-  uuid: 92720ee3-27b3-4204-ad2f-d5c8570a4404
-  servername: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
-  skip-cert-verify: false
-  tls: true
+      Host: 3h-unitedstates1.09vpn.com
+- name: ??- 218 264M 46ms
+  type: ss
+  server: 216.106.178.233
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
-    path: /0df6c30383d404f8
+- name: ??- 256M 83ms
+  type: ss
+  server: 142.202.49.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 160 224M 65ms
+  type: ss
+  server: 38.64.138.224
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 070 205M 73ms
+  type: ss
+  server: 38.68.134.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 224 149M 55ms
+  type: ss
+  server: 38.68.134.64
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 188 94M 82ms
+  type: ss
+  server: 38.83.113.52
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: wireguard
   server: 162.159.192.9
   port: 2408
@@ -252,30 +149,22 @@ proxy-groups:
   tolerance: 50
   lazy: false
   proxies:
-  - ??- 014 1153M 43ms
-  - ??-US-188.208.48.9- 999M 54ms
-  - ??- 788 906M 64ms
-  - ??-US-193.151.163.1 865M 51ms
-  - ??- 869 600M 34ms
-  - ??-US-40.27.216.81- 592M 92ms
-  - ??-CA-178.93.212.10 569M 104ms
-  - ??-CA-178.93.212.17 489M 101ms
-  - ??-US-62.169.132.20 416M 95ms
-  - ??- 819 331M 45ms
-  - ??-US-167.88.62.69- 328M 100ms
-  - ??- 811 285M 69ms
-  - ??-US-68.67.199.171 277M 104ms
-  - ??-US-38.99.82.25-0 268M 59ms
-  - ??- 816 261M 77ms
-  - ??- 835 257M 54ms
-  - ??- 870 227M 73ms
-  - ??-US-67.220.74.86- 212M 100ms
-  - ??- 871 182M 68ms
-  - ??-US-152.233.17.98 159M 97ms
-  - ??- 818 131M 75ms
-  - ??- 1227 128M 86ms
-  - ??- 1165 111M 78ms
-  - ??- 1091 18M 85ms
+  - ??- 304 504M 59ms
+  - ??- 213 453M 61ms
+  - ??- 145 448M 50ms
+  - ??- 336 441M 55ms
+  - ??- 344 422M 57ms
+  - ??- 071 400M 85ms
+  - ??- 164 398M 49ms
+  - ??- Join+Telegram:@ 397M 63ms
+  - ??- 152 373M 62ms
+  - ??-@NexGozar | 9#3 341M 82ms
+  - ??- 218 264M 46ms
+  - ??- 256M 83ms
+  - ??- 160 224M 65ms
+  - ??- 070 205M 73ms
+  - ??- 224 149M 55ms
+  - ??- 188 94M 82ms
   - WARP-CF
 rules:
 - GEOIP,CN,DIRECT
