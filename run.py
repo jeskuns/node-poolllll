@@ -355,10 +355,17 @@ def probe(max_nodes=6000, max_test_bandwidth=60):
 
     exe = get_mihomo()
     log("启动内核...")
+    _logf = open(os.path.join(WORK, "mihomo.log"), "wb")
     proc = subprocess.Popen([exe, "-d", WORK, "-f", cfg_path],
-                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                            stdout=_logf, stderr=_logf)
     try:
         if not _wait_api():
+            _logf.flush()
+            try:
+                _tail = io.open(os.path.join(WORK, "mihomo.log"), encoding="utf-8", errors="replace").read()[-5000:]
+            except Exception as _e:
+                _tail = "log read failed: %r" % (_e,)
+            log("mihomo exit=%r\n----- mihomo.log tail -----\n%s\n----- end -----" % (proc.poll(), _tail))
             raise RuntimeError("内核 API 未就绪")
 
         d = _api("/proxies")["proxies"]
