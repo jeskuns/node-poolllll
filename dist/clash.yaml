@@ -1,95 +1,171 @@
-# auto-generated 2026-12-28 02:13 UTC
-# available 12 nodes after cleaning
+# auto-generated 2026-12-29 05:42 UTC
+# available 22 nodes after cleaning
 # groups: AUTO (url-test) / NODE (select)
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: ??- 300 1013M 20ms
+- name: ??- 302 868M 48ms
   type: ss
-  server: 135.148.42.13
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: ??-@VPsave#9 703M 17ms
-  type: ss
-  server: 23.154.136.104
+  server: 173.232.182.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 163 623M 15ms
+- name: ??- 411 735M 69ms
+  type: vmess
+  network: tcp
+  server: 173.232.182.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: ??- 213 498M 55ms
   type: ss
-  server: 23.154.136.130
+  server: 38.68.134.131
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 299 376M 23ms
+- name: ??- 041 477M 63ms
   type: ss
-  server: 142.202.49.94
+  server: 167.88.62.4
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 158 319M 15ms
+- name: ??- 039 445M 51ms
   type: ss
-  server: 67.220.95.127
+  server: 38.68.134.239
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??-@flyv2ray#4 318M 17ms
+- name: ??- 022 429M 51ms
   type: ss
-  server: 23.154.136.236
+  server: 167.88.62.7
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 315M 30ms
+- name: ??- 188 424M 61ms
   type: ss
-  server: 142.202.49.108
+  server: 38.114.121.171
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 308M 18ms
+- name: ??- 185 421M 78ms
   type: ss
-  server: 23.154.136.13
+  server: 172.111.38.69
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 289 248M 15ms
+- name: ??- 035 400M 77ms
   type: ss
-  server: 67.220.95.43
+  server: 38.68.135.153
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 196 203M 19ms
+- name: ??- 143 368M 52ms
   type: ss
-  server: 142.202.49.109
+  server: 167.88.62.68
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- Join+Telegram:@ 61M 25ms
+- name: ??- 054 357M 81ms
   type: ss
-  server: 15.204.246.108
-  port: 8881
+  server: 38.68.134.65
+  port: 19999
   cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??-@OutlineReleasedKe 21M 28ms
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  port: 2443
-  server: 51.81.87.73
-  sni: rs6.freeguard.org
-  tls: false
-  type: hysteria2
+- name: ??- 333 344M 77ms
+  type: ss
+  server: 148.72.132.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 060 320M 83ms
+  type: ss
+  server: 38.83.113.43
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 138 311M 43ms
+  type: ss
+  server: 67.220.73.184
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 141 286M 55ms
+  type: ss
+  server: 38.114.121.152
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 307 280M 81ms
+  type: ss
+  server: 162.251.60.67
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 413 200M 65ms
+  type: vmess
+  network: tcp
+  server: 173.232.182.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: ??- 207 190M 83ms
+  type: ss
+  server: 216.106.178.234
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 029 148M 53ms
+  type: ss
+  server: 173.232.182.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 051 121M 53ms
+  type: ss
+  server: 173.232.182.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 170 100M 65ms
+  type: ss
+  server: 38.18.231.123
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ??- 058 86M 72ms
+  type: ss
+  server: 38.128.66.176
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: wireguard
   server: 162.159.192.9
   port: 2408
@@ -111,18 +187,28 @@ proxy-groups:
   tolerance: 50
   lazy: false
   proxies:
-  - ??- 300 1013M 20ms
-  - ??-@VPsave#9 703M 17ms
-  - ??- 163 623M 15ms
-  - ??- 299 376M 23ms
-  - ??- 158 319M 15ms
-  - ??-@flyv2ray#4 318M 17ms
-  - ??- 315M 30ms
-  - ??- 308M 18ms
-  - ??- 289 248M 15ms
-  - ??- 196 203M 19ms
-  - ??- Join+Telegram:@ 61M 25ms
-  - ??-@OutlineReleasedKe 21M 28ms
+  - ??- 302 868M 48ms
+  - ??- 411 735M 69ms
+  - ??- 213 498M 55ms
+  - ??- 041 477M 63ms
+  - ??- 039 445M 51ms
+  - ??- 022 429M 51ms
+  - ??- 188 424M 61ms
+  - ??- 185 421M 78ms
+  - ??- 035 400M 77ms
+  - ??- 143 368M 52ms
+  - ??- 054 357M 81ms
+  - ??- 333 344M 77ms
+  - ??- 060 320M 83ms
+  - ??- 138 311M 43ms
+  - ??- 141 286M 55ms
+  - ??- 307 280M 81ms
+  - ??- 413 200M 65ms
+  - ??- 207 190M 83ms
+  - ??- 029 148M 53ms
+  - ??- 051 121M 53ms
+  - ??- 170 100M 65ms
+  - ??- 058 86M 72ms
   - WARP-CF
 rules:
 - GEOIP,CN,DIRECT
